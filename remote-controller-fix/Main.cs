@@ -8,7 +8,6 @@ using UnityModManagerNet;
 
 namespace RemoteControllerFix;
 
-[EnableReloading]
 public static class Main
 {
 	public static bool Enabled = true;
